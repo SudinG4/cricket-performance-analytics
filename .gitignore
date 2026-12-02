@@ -222,3 +222,25 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .DS_Store
+# Cricket Analytics - Project Specific
+
+# Raw datasets
+data/
+
+# Pipeline execution history
+pipeline-history.csv
+
+# Sensitive environment files
+.env.*
+!.env.example
+
+# Database backups
+*.dump
+*.sql.gz
+*.bak
+
+# Temporary Excel files
+~$*.xlsx
+
+# Local editor settings
+.vscode/
